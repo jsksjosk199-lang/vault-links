@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vault-links"
+version = "0.1.0"
+description = "Detect new broken and ambiguous wikilinks between Obsidian vault copies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+
+[project.scripts]
+vault-links = "vault_links:main"
+
+[tool.setuptools]
+py-modules = ["vault_links"]
